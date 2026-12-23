@@ -1,0 +1,5 @@
+bot-state.json
+*.log
+commit.txt
+.env
+node_modules/
